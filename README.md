@@ -1,23 +1,25 @@
-# Chronoquest
+# PHQuest
 
-Chronoquest is a full-stack quiz game application designed for educational and entertainment purposes. It features a robust FastAPI backend and a dynamic mobile frontend built with React Native and Expo.
+PHQuest is a full-stack Philippines-themed quiz game application designed for educational and entertainment purposes. It features a robust FastAPI backend and a dynamic mobile frontend built with React Native and Expo, focusing on Philippine Geography, History, and Culture.
 
 ## Project Structure
 
 - **`backend/`**: FastAPI application handling game logic, user authentication, and data management.
   - Using SQLite for database storage (`phquest.db`).
-  - Automated question seeding for World History and Philippines history.
+  - **Philippines-Specific Questions**: Includes categorized questions (Geography, History, Culture) with varying difficulty levels (Easy, Medium, Hard).
 - **`mobile/`**: React Native mobile application built with Expo.
-  - Interactive UI for quiz battles.
-  - State management for player sessions.
+  - Interactive UI for quiz battles themed around Philippine trivia.
+  - Secure authentication and player profile management.
 - **`start.sh`**: Convenience script to launch both backend and frontend simultaneously.
 
 ## Features
 
-- **User Authentication**: Secure login and registration.
-- **Quiz Battle**: Engaging gameplay with timed questions.
-- **Leaderboard**: Compete with other players and track your rank.
-- **Automated Seeding**: Initial setup includes a pool of world history questions.
+- **Thematic Quiz Content**: Dive into the rich history and culture of the Philippines.
+- **Categorized Challenges**: Choose from Geography, History, or Culture.
+- **Difficulty Levels**: Test your knowledge with Easy, Medium, and Hard questions.
+- **User Authentication**: Secure player accounts with JWT-based authentication.
+- **Leaderboard**: Compete with other Filipinos and track your ranking globally.
+- **Automated Seeding**: Quick setup with a comprehensive set of Philippine trivia.
 
 ## Prerequisites
 
@@ -67,4 +69,4 @@ Once the backend is running, you can access the interactive API documentation at
 
 ## License
 
-Private / School Project
+Private / School Project (4th Year, UFT PHESS)
